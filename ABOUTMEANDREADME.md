@@ -1,5 +1,6 @@
-# YannerBro_07
-### Hi, I'm YannerBro_07!
+# About ME!
+
+### Hi, I'm YannerBro!
 
 I'm a Software Engineering student exploring full-stack development and building practical projects.
 
